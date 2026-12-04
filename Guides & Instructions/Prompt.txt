@@ -1,0 +1,82 @@
+# Power BI Documentation & Modelling Standards
+
+Using the supplied Power BI project files (PBIP), produce two separate technical documents.
+
+## Part 1 – IRM Power BI Technical Handover
+
+Document the existing Information Risk Management (IRM) Power BI implementation, preserving its technical and business knowledge.
+
+Cover:
+
+- **Asset inventory:** Reports, semantic models, tables, measures, relationships and perspectives.
+- **Perspective breakdown:** Document every item within each perspective, including its purpose, definition and dependencies.
+- **Data architecture:** Sources, ingestion, transformations and data flows.
+- **Data modelling:** Table structures, relationships, keys and model architecture.
+- **Calculations:** DAX measures, business logic, assumptions and calculation methodologies.
+- **Standards:** Existing naming conventions, development practices and design decisions.
+- **Maintenance:** Dependencies, technical considerations and operational guidance.
+
+Use actual company terminology, object names, business definitions and implementation practices.
+
+The objective is to create a comprehensive technical reference that allows another developer to understand, maintain and extend the solution.
+
+## Part 2 – Generic Power BI Modelling & Development Specification
+
+Create a standalone, reusable technical methodology for designing Power BI data models and semantic models, applicable across different organisations and business domains.
+
+Base the methodology primarily on Kimball dimensional modelling principles and established Power BI practices.
+
+### A. Modelling patterns and architecture
+Cover:
+- Star schema, snowflake schema and fact constellation (galaxy schema).
+- Hybrid and more complex dimensional models.
+- Fact and dimension separation.
+- Role-playing, conformed and slowly changing dimensions.
+- Bridge tables, junk dimensions and degenerate dimensions.
+
+### B. Table classifications
+Define standard structures and conventions for:
+- Transaction fact tables.
+- Periodic snapshot fact tables.
+- Accumulating snapshot fact tables.
+- Factless fact tables.
+- Dimension tables.
+- Reference and lookup tables.
+- Bridge tables.
+- Staging and intermediate tables.
+- Aggregated fact tables.
+
+### C. Power BI semantic model standards
+Cover:
+- Measures, calculated columns and calculated tables.
+- Relationships, cardinality and filter direction.
+- Date dimensions and time intelligence.
+- Hierarchies, perspectives and display folders.
+- Calculation groups and row-level security.
+- Technical versus user-facing fields.
+
+### D. Reusable implementation templates
+
+For each relevant modelling pattern and component, establish:
+
+- Purpose and appropriate use cases.
+- Recommended naming conventions.
+- Standard table structure and columns.
+- Keys, relationships and granularity.
+- Calculation and transformation practices.
+- Generic implementation examples.
+- How the component integrates into the wider semantic model.
+
+### E. Design principles
+
+Establish a consistent approach to selecting modelling patterns, organising model components and maintaining scalable, understandable Power BI solutions.
+
+## General instructions
+
+- Treat the two documents as independent deliverables with different purposes.
+- Use the actual PBIP implementation as the source of truth for Part 1.
+- Make Part 2 a standalone, domain-independent technical specification.
+- Distinguish confirmed implementation details, inferred practices and recommendations.
+- Do not invent undocumented logic or technical decisions.
+- Prioritise completeness, traceability, consistency and practical examples.
+- Use structured tables and templates wherever appropriate.
